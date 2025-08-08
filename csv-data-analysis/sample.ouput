@@ -1,0 +1,28 @@
+
+
+CSV (sales.csv):
+
+Product,Sales
+A,100
+B,150
+A,50
+C,200
+
+
+*After groupby('Product')['Sales'].sum():*
+
+Product
+A    150
+B    150
+C    200
+Name: Sales, dtype: int64
+
+
+Bar Chart Output:
+- X-axis: Product labels (A, B, C)
+- Y-axis: Total Sales
+- Bars:
+  - A → 150
+  - B → 150
+  - C → 200
+
